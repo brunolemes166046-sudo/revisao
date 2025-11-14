@@ -1,0 +1,65 @@
+/* RAIZ */
+* {
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content:space-between;
+}
+
+header img {
+width: 400px;
+height: auto;
+margin: 0 30px ;
+padding: 0 ;
+}
+
+header ul {
+display: flex;
+list-style-type: none;
+
+}
+
+header ul li {
+
+padding: 0 5px;
+}
+
+main {
+
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    margin: 30px;
+    background-color: rgb(27, 88, 2);
+    border-radius: 25px;
+
+    animation: rgb 2s infinite linear;
+
+}
+
+main  .imagem img {
+   width: 500px;
+}
+
+
+main .texto{
+
+    padding: 50px;
+    font-size: 15px;
+}
+ @keyframes rgb{
+    30% {background-color: rgb(9, 206, 85);}
+    60%{background-color: rgb(6, 228, 217);}
+    80%{background-color: rgb(2, 87, 21);}
+    60%{background-color: rgb(8, 42, 197);}
+    60%{background-color: rgb(233, 35, 0);}
+ }
+
